@@ -31,7 +31,7 @@ LIMIT = 120
 
 
 def validate(text: str) -> None:
-    """Guard against text that is not one tidy line within the limit."""
+    """Reject any text that is not a single tidy line within the limit."""
     body = text[:-1] if text.endswith("\n") else text
     if not 1 <= len(body) <= LIMIT:
         raise ValueError("entry length out of range")
