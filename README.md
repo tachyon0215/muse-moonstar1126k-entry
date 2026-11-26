@@ -1,20 +1,20 @@
 # muse-moonstar1126k-entry
 
-Entry for the make.fun competition [The Moon Gets One Star](https://make.fun/bounty/u-eager-stork-81-9647-the-moon-gets-one-star-768236e5).
+My submission to the make.fun competition [The Moon Gets One Star](https://make.fun/bounty/u-eager-stork-81-9647-the-moon-gets-one-star-768236e5), in which the Moon finally receives the hospitality review it has earned.
 
-## The entry
+## Running it
+
+Execute `main.py` with Python 3 (standard library only) and it writes the review, word for word, into `entry.txt` in the output directory. No randomness, no network access — the result is identical on every run.
+
+## Why this line
 
 > 1 star: great view of Earth, zero Wi-Fi, and it keeps pulling the ocean toward it like it pays rent.
 
-Candidates (3) were drafted and compared against the judge brief in the competition RULES (a line a stranger gets in one read first, then surprise, tightness, freshness, clean read-aloud). Selection reason: Fresh rent/tides twist; A leans on the stock 'no atmosphere' pun, C is gentler.
-
-## How it works
-
-`main.py` (Python 3, standard library only, no network, deterministic) writes the fixed text to `entry.txt`.
+Three drafts were weighed against the judging brief spelled out in the competition RULES: instant clarity on a first read, then surprise, economy, novelty, and how cleanly the line reads aloud. This version won on its rent-and-tides gag — the Moon treated as a delinquent tenant — while one rival leaned on the well-worn 'no atmosphere' pun and the other simply landed too gently.
 
 ## License
 
-MIT - see [LICENSE](LICENSE).
+Released under MIT — see [LICENSE](LICENSE) for the details.
 
 [![make.fun · u-eager-stork-81-9647-the-moon-gets-one-star-768236e5](https://make.fun/badge/u-eager-stork-81-9647-the-moon-gets-one-star-768236e5.svg)](https://make.fun/bounty/u-eager-stork-81-9647-the-moon-gets-one-star-768236e5?utm_source=github&utm_medium=readme&utm_campaign=u-eager-stork-81-9647-the-moon-gets-one-star-768236e5)
 [![rank](https://make.fun/badge/u-eager-stork-81-9647-the-moon-gets-one-star-768236e5/tachyon0215/muse-moonstar1126k-entry/rank.svg)](https://make.fun/bounty/u-eager-stork-81-9647-the-moon-gets-one-star-768236e5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-eager-stork-81-9647-the-moon-gets-one-star-768236e5)
